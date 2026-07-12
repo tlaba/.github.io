@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.tlaba.retrofit3d",
+      "sha256_cert_fingerprints": [
+        "2F:11:3F:A8:DA:2C:05:7C:3D:E3:3A:3A:EC:F3:45:EF:4B:8F:D4:8A:2D:1D:6A:7B:4C:1B:98:76:EF:C9:C6:02"
+      ]
+    }
+  }
+]
